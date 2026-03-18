@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>App Kiau</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    header {
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      background: white;
+    }
+
+    .search {
+      padding: 10px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .cat {
+      background: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+
+    .section {
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    .card {
+      background: white;
+      margin: 10px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+    }
+
+    .card-content {
+      padding: 10px;
+    }
+
+    .btn {
+      display: block;
+      background: #007bff;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      border-radius: 8px;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>App Kiau</header>
+
+<div class="search">
+  <input placeholder="Buscar empresas ou serviços...">
+</div>
+
+<div class="categories">
+  <div class="cat">💈 Barbearias</div>
+  <div class="cat">🍔 Lanchonetes</div>
+  <div class="cat">🛒 Comércio</div>
+  <div class="cat">🏥 Saúde</div>
+  <div class="cat">🎉 Eventos</div>
+  <div class="cat">🔧 Serviços</div>
+</div>
+
+<div class="section">🔥 Destaques</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+  <div class="card-content">
+    <strong>Barbearia Kiau</strong><br>
+    ⭐ 4.8 • Aberto agora
+    <a href="#" class="btn">Agendar</a>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+  <div class="card-content">
+    <strong>Lanchonete Top</strong><br>
+    ⭐ 4.6 • Promoção hoje
+    <a href="#" class="btn">Ver cardápio</a>
+  </div>
+</div>
+
+</body>
+</html>
